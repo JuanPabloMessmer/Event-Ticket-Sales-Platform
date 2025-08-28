@@ -1,0 +1,23 @@
+package com.jpmessmer.eventsweb.exceptions;
+
+public class UpdateEventException extends EventTicketException{
+
+    public UpdateEventException() {
+    }
+
+    public UpdateEventException(String message) {
+        super(message);
+    }
+
+    public UpdateEventException(String message, Throwable cause) {
+        super(message, cause);
+    }
+
+    public UpdateEventException(Throwable cause) {
+        super(cause);
+    }
+
+    public UpdateEventException(String message, Throwable cause, boolean enableSuppression, boolean writableStackTrace) {
+        super(message, cause, enableSuppression, writableStackTrace);
+    }
+}
